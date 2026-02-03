@@ -1,0 +1,63 @@
+{
+  "workflow_name": "Intelligent Knowledge Search Assistant",
+  "architecture": "Single Agent with Knowledge Base (RAG)",
+  "created_at": "2026-02-03",
+  "agents": [
+    {
+      "node_id": "knowledge_search_agent",
+      "agent_id": "69827e008b7b2f8d7d36411e",
+      "agent_name": "Knowledge Search Agent",
+      "agent_type": "Single Agent with RAG",
+      "description": "Searches uploaded PDF knowledge base to answer user queries accurately, provides cited responses with source references and relevant excerpts",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "69827de97311df9b1f064392",
+      "rag_name": "userdocumentsknowledgebasehcz9",
+      "response_schema_file": "response_schemas/knowledge_search_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "User Documents Knowledge Base",
+      "rag_id": "69827de97311df9b1f064392",
+      "rag_name": "userdocumentsknowledgebasehcz9",
+      "description": "Stores and indexes user-uploaded PDF documents for semantic search and retrieval",
+      "purpose": "RAG-based document search with citations and excerpts"
+    }
+  ],
+  "workflow_structure": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Search Query",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "knowledge_search_agent",
+        "type": "Agent",
+        "label": "Knowledge Search Agent",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Cited Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "knowledge_search_agent"
+      },
+      {
+        "source": "knowledge_search_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}

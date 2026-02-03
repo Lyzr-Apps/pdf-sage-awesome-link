@@ -1,0 +1,24 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69827e008b7b2f8d7d36411e",
+  "test_message": "What are the key findings in the Q3 report?",
+  "expected_purpose": "assistant",
+  "timestamp": "2026-02-03T23:01:22.386592",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "After a thorough search of the knowledge base, there is no information available related to the key findings in the Q3 report.",
+      "sources": [],
+      "citations": {}
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-19T21:40:41Z",
+      "sources_count": 0,
+      "query_context": "Requested key findings from the Q3 report"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"After a thorough search of the knowledge base, there is no information available related to the key findings in the Q3 report.\",\n    \"sources\": [],\n    \"citations\": {}\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-19T21:40:41Z\",\n    \"sources_count\": 0,\n    \"query_context\": \"Requested key findings from the Q3 report\"\n  }\n}"
+}

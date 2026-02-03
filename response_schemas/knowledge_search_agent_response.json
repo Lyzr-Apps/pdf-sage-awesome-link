@@ -1,0 +1,54 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69827e008b7b2f8d7d36411e",
+  "agent_purpose": "knowledge_search",
+  "description": "Schema for Knowledge Search Agent responses with cited answers, source references, excerpts, and citation mappings",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "citations": {}
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sources_count": "number",
+      "query_context": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "After a thorough search of the knowledge base, there is no information available related to the key findings in the Q3 report.",
+      "sources": [],
+      "citations": {}
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-19T21:40:41Z",
+      "sources_count": 0,
+      "query_context": "Requested key findings from the Q3 report"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-03T23:01:22.387120",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "After a thorough search of the knowledge base, there is no information available related to the key findings in the Q3 report.",
+      "sources": [],
+      "citations": {}
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-19T21:40:41Z",
+      "sources_count": 0,
+      "query_context": "Requested key findings from the Q3 report"
+    }
+  },
+  "test_passed": true
+}
